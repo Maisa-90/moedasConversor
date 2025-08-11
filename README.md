@@ -35,15 +35,16 @@ A biblioteca **Gson** (versão 2.11.0) já está incluída na pasta `lib` do pro
 
 ```bash
 === Conversor de Moedas ===
-Escolha a moeda base:
+Escolhe a moeda base:
 1 - ARS
 2 - BOB
 3 - BRL
 4 - CLP
 5 - COP
 6 - USD
+0 - Sair
 Opção: 6
-Escolha a moeda para converter:
+Escolhe a moeda para converter (target):
 1 - ARS
 2 - BOB
 3 - BRL
@@ -52,7 +53,7 @@ Escolha a moeda para converter:
 6 - USD
 Opção: 3
 Valor a converter (USD): 10
-Resultado: 52.34 BRL (1 USD = 5.234000 BRL)
+Resultado: 54,29 BRL (1 USD = 5,429100 BRL)
 ```
 
 ### Observações
