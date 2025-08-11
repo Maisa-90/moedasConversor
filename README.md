@@ -13,7 +13,7 @@ O conversor suporta a conversão entre as seguintes moedas:
   * **COP** (Peso Colombiano)
   * **USD** (Dólar Americano)
 
-As taxas de câmbio são obtidas diretamente da API [ExchangeRate Host](https://exchangerate.host/).
+As taxas de câmbio são obtidas diretamente da API [ExchangeRate Host](https://exchangerate-api.com).
 
 ### Pré-requisitos
 
