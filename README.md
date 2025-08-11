@@ -28,7 +28,7 @@ A biblioteca **Gson** (versão 2.11.0) já está incluída na pasta `lib` do pro
 
 1.  Clone este repositório para sua máquina local.
 2.  Abra o projeto em sua IDE.
-3.  No IntelliJ IDEA, verifique se o arquivo `lib/gson-2.11.0.jar` foi adicionado ao **classpath** do módulo. Caso não esteja, adicione-o nas configurações do módulo (**F4** \> **Dependencies** \> **+** \> **JARs or directories...**).
+3.  No IntelliJ IDEA, verifique se o arquivo `lib/gson-2.11.0.jar` foi adicionado ao **classpath** do módulo. Caso não esteja, adicione-o nas configurações do módulo.
 4.  Execute o arquivo `Main.java` para iniciar o programa.
 
 ### Exemplo de Uso
